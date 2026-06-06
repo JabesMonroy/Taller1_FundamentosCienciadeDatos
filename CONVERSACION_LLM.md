@@ -3,9 +3,9 @@
 **Actividad:** Modelar una base de datos con POO en Python — DataCo
 **Curso:** Fundamentos de Ciencia de Datos · UNAL — Especialización en Estadística
 **Autor:** Jabes Monroy (jmonroyb@unal.edu.co)
-**Asistente:** Claude (Anthropic) vía Claude Code
+**Asistente:** Claude (Anthropic) vía Claude navegador
 
-> Reemplaza esta sección con el enlace público a la conversación si tu plataforma lo permite.
+> (https://claude.ai/share/beacd220-9a39-40b7-9f45-3982b6ac45b5)
 
 ---
 
@@ -41,24 +41,3 @@ innecesarios ni exceso de texto plano.
 
 El notebook se ejecutó de principio a fin: **10 pruebas unitarias en estado OK** y los
 reportes (`Proyecto.reporte()` y `DataCo.reporte_global()`) se generan correctamente.
-
----
-
-## Buenas prácticas aplicadas
-
-- Nombres descriptivos en español coherentes con el dominio.
-- Validaciones tempranas con excepciones específicas (`ValueError` / `TypeError`).
-- Encapsulamiento de estado mutable; exposición de solo lectura.
-- Separación de responsabilidades (entidades vs. fachada del sistema).
-- Pruebas unitarias automatizadas como red de seguridad.
-
-## Sugerencia de flujo Git
-
-```bash
-git init
-git add Taller1_JabesMonroy.ipynb CONVERSACION_LLM.md
-git commit -m "feat: modelo POO de DataCo con pruebas unitarias"
-git branch -M main
-git remote add origin <URL_DEL_REPO>
-git push -u origin main
-```
